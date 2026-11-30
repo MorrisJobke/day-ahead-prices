@@ -1,8 +1,8 @@
 {
   "data_period": {
     "start": "2020-01-01",
-    "end": "2026-11-30",
-    "total_days": 2526
+    "end": "2026-12-01",
+    "total_days": 2527
   },
   "total_negative_units": 3848,
   "total_negative_hours": 2303.75,
@@ -22,9 +22,10 @@
       "8": 56.5,
       "9": 35.75,
       "10": 1.75,
-      "11": 0.0
+      "11": 0.0,
+      "12": 0.0
     },
-    "months": 11
+    "months": 12
   },
   "eeg_rule_info": {
     "rule_start_date": "2025-02-25",
