@@ -4,800 +4,6 @@
     "lng": 10.4515
   },
   "yesterday": {
-    "date": "2026-11-30",
-    "resolution": "quarter_hourly",
-    "prices": [
-      {
-        "unix_seconds": 1795993200,
-        "price": 200.29
-      },
-      {
-        "unix_seconds": 1795994100,
-        "price": 199.08
-      },
-      {
-        "unix_seconds": 1795995000,
-        "price": 192.78
-      },
-      {
-        "unix_seconds": 1795995900,
-        "price": 193.19
-      },
-      {
-        "unix_seconds": 1795996800,
-        "price": 193.62
-      },
-      {
-        "unix_seconds": 1795997700,
-        "price": 189.4
-      },
-      {
-        "unix_seconds": 1795998600,
-        "price": 188.69
-      },
-      {
-        "unix_seconds": 1795999500,
-        "price": 184.01
-      },
-      {
-        "unix_seconds": 1796000400,
-        "price": 186.81
-      },
-      {
-        "unix_seconds": 1796001300,
-        "price": 182.91
-      },
-      {
-        "unix_seconds": 1796002200,
-        "price": 181.0
-      },
-      {
-        "unix_seconds": 1796003100,
-        "price": 180.87
-      },
-      {
-        "unix_seconds": 1796004000,
-        "price": 181.63
-      },
-      {
-        "unix_seconds": 1796004900,
-        "price": 179.8
-      },
-      {
-        "unix_seconds": 1796005800,
-        "price": 180.17
-      },
-      {
-        "unix_seconds": 1796006700,
-        "price": 181.07
-      },
-      {
-        "unix_seconds": 1796007600,
-        "price": 181.14
-      },
-      {
-        "unix_seconds": 1796008500,
-        "price": 180.09
-      },
-      {
-        "unix_seconds": 1796009400,
-        "price": 181.08
-      },
-      {
-        "unix_seconds": 1796010300,
-        "price": 179.8
-      },
-      {
-        "unix_seconds": 1796011200,
-        "price": 182.22
-      },
-      {
-        "unix_seconds": 1796012100,
-        "price": 186.81
-      },
-      {
-        "unix_seconds": 1796013000,
-        "price": 198.83
-      },
-      {
-        "unix_seconds": 1796013900,
-        "price": 221.5
-      },
-      {
-        "unix_seconds": 1796014800,
-        "price": 202.42
-      },
-      {
-        "unix_seconds": 1796015700,
-        "price": 246.7
-      },
-      {
-        "unix_seconds": 1796016600,
-        "price": 275.36
-      },
-      {
-        "unix_seconds": 1796017500,
-        "price": 288.52
-      },
-      {
-        "unix_seconds": 1796018400,
-        "price": 283.45
-      },
-      {
-        "unix_seconds": 1796019300,
-        "price": 298.95
-      },
-      {
-        "unix_seconds": 1796020200,
-        "price": 294.65
-      },
-      {
-        "unix_seconds": 1796021100,
-        "price": 304.41
-      },
-      {
-        "unix_seconds": 1796022000,
-        "price": 303.38
-      },
-      {
-        "unix_seconds": 1796022900,
-        "price": 312.05
-      },
-      {
-        "unix_seconds": 1796023800,
-        "price": 303.94
-      },
-      {
-        "unix_seconds": 1796024700,
-        "price": 299.04
-      },
-      {
-        "unix_seconds": 1796025600,
-        "price": 308.18
-      },
-      {
-        "unix_seconds": 1796026500,
-        "price": 299.91
-      },
-      {
-        "unix_seconds": 1796027400,
-        "price": 294.22
-      },
-      {
-        "unix_seconds": 1796028300,
-        "price": 287.22
-      },
-      {
-        "unix_seconds": 1796029200,
-        "price": 298.23
-      },
-      {
-        "unix_seconds": 1796030100,
-        "price": 294.66
-      },
-      {
-        "unix_seconds": 1796031000,
-        "price": 286.0
-      },
-      {
-        "unix_seconds": 1796031900,
-        "price": 285.99
-      },
-      {
-        "unix_seconds": 1796032800,
-        "price": 280.86
-      },
-      {
-        "unix_seconds": 1796033700,
-        "price": 282.36
-      },
-      {
-        "unix_seconds": 1796034600,
-        "price": 282.82
-      },
-      {
-        "unix_seconds": 1796035500,
-        "price": 287.0
-      },
-      {
-        "unix_seconds": 1796036400,
-        "price": 266.07
-      },
-      {
-        "unix_seconds": 1796037300,
-        "price": 271.39
-      },
-      {
-        "unix_seconds": 1796038200,
-        "price": 280.67
-      },
-      {
-        "unix_seconds": 1796039100,
-        "price": 283.65
-      },
-      {
-        "unix_seconds": 1796040000,
-        "price": 286.0
-      },
-      {
-        "unix_seconds": 1796040900,
-        "price": 287.23
-      },
-      {
-        "unix_seconds": 1796041800,
-        "price": 292.67
-      },
-      {
-        "unix_seconds": 1796042700,
-        "price": 297.99
-      },
-      {
-        "unix_seconds": 1796043600,
-        "price": 291.93
-      },
-      {
-        "unix_seconds": 1796044500,
-        "price": 311.82
-      },
-      {
-        "unix_seconds": 1796045400,
-        "price": 315.69
-      },
-      {
-        "unix_seconds": 1796046300,
-        "price": 319.93
-      },
-      {
-        "unix_seconds": 1796047200,
-        "price": 315.49
-      },
-      {
-        "unix_seconds": 1796048100,
-        "price": 318.12
-      },
-      {
-        "unix_seconds": 1796049000,
-        "price": 301.17
-      },
-      {
-        "unix_seconds": 1796049900,
-        "price": 287.26
-      },
-      {
-        "unix_seconds": 1796050800,
-        "price": 290.91
-      },
-      {
-        "unix_seconds": 1796051700,
-        "price": 286.74
-      },
-      {
-        "unix_seconds": 1796052600,
-        "price": 291.49
-      },
-      {
-        "unix_seconds": 1796053500,
-        "price": 292.49
-      },
-      {
-        "unix_seconds": 1796054400,
-        "price": 291.66
-      },
-      {
-        "unix_seconds": 1796055300,
-        "price": 289.27
-      },
-      {
-        "unix_seconds": 1796056200,
-        "price": 284.97
-      },
-      {
-        "unix_seconds": 1796057100,
-        "price": 286.0
-      },
-      {
-        "unix_seconds": 1796058000,
-        "price": 298.44
-      },
-      {
-        "unix_seconds": 1796058900,
-        "price": 286.35
-      },
-      {
-        "unix_seconds": 1796059800,
-        "price": 286.57
-      },
-      {
-        "unix_seconds": 1796060700,
-        "price": 289.99
-      },
-      {
-        "unix_seconds": 1796061600,
-        "price": 294.8
-      },
-      {
-        "unix_seconds": 1796062500,
-        "price": 287.29
-      },
-      {
-        "unix_seconds": 1796063400,
-        "price": 287.28
-      },
-      {
-        "unix_seconds": 1796064300,
-        "price": 280.77
-      },
-      {
-        "unix_seconds": 1796065200,
-        "price": 250.45
-      },
-      {
-        "unix_seconds": 1796066100,
-        "price": 264.11
-      },
-      {
-        "unix_seconds": 1796067000,
-        "price": 250.13
-      },
-      {
-        "unix_seconds": 1796067900,
-        "price": 227.31
-      },
-      {
-        "unix_seconds": 1796068800,
-        "price": 249.06
-      },
-      {
-        "unix_seconds": 1796069700,
-        "price": 215.71
-      },
-      {
-        "unix_seconds": 1796070600,
-        "price": 208.93
-      },
-      {
-        "unix_seconds": 1796071500,
-        "price": 199.18
-      },
-      {
-        "unix_seconds": 1796072400,
-        "price": 218.25
-      },
-      {
-        "unix_seconds": 1796073300,
-        "price": 208.62
-      },
-      {
-        "unix_seconds": 1796074200,
-        "price": 205.54
-      },
-      {
-        "unix_seconds": 1796075100,
-        "price": 196.98
-      },
-      {
-        "unix_seconds": 1796076000,
-        "price": 206.39
-      },
-      {
-        "unix_seconds": 1796076900,
-        "price": 188.52
-      },
-      {
-        "unix_seconds": 1796077800,
-        "price": 188.25
-      },
-      {
-        "unix_seconds": 1796078700,
-        "price": 181.16
-      }
-    ],
-    "negative_periods": [],
-    "stats": {
-      "min_price": 179.8,
-      "max_price": 319.93,
-      "avg_price": 252.27,
-      "negative_hours": 0
-    }
-  },
-  "today": {
-    "date": "2026-12-01",
-    "resolution": "quarter_hourly",
-    "prices": [
-      {
-        "unix_seconds": 1796079600,
-        "price": 186.51
-      },
-      {
-        "unix_seconds": 1796080500,
-        "price": 187.48
-      },
-      {
-        "unix_seconds": 1796081400,
-        "price": 191.66
-      },
-      {
-        "unix_seconds": 1796082300,
-        "price": 191.41
-      },
-      {
-        "unix_seconds": 1796083200,
-        "price": 190.74
-      },
-      {
-        "unix_seconds": 1796084100,
-        "price": 189.58
-      },
-      {
-        "unix_seconds": 1796085000,
-        "price": 187.6
-      },
-      {
-        "unix_seconds": 1796085900,
-        "price": 180.78
-      },
-      {
-        "unix_seconds": 1796086800,
-        "price": 180.0
-      },
-      {
-        "unix_seconds": 1796087700,
-        "price": 177.66
-      },
-      {
-        "unix_seconds": 1796088600,
-        "price": 177.29
-      },
-      {
-        "unix_seconds": 1796089500,
-        "price": 173.78
-      },
-      {
-        "unix_seconds": 1796090400,
-        "price": 176.49
-      },
-      {
-        "unix_seconds": 1796091300,
-        "price": 176.38
-      },
-      {
-        "unix_seconds": 1796092200,
-        "price": 173.57
-      },
-      {
-        "unix_seconds": 1796093100,
-        "price": 170.28
-      },
-      {
-        "unix_seconds": 1796094000,
-        "price": 174.08
-      },
-      {
-        "unix_seconds": 1796094900,
-        "price": 173.26
-      },
-      {
-        "unix_seconds": 1796095800,
-        "price": 173.94
-      },
-      {
-        "unix_seconds": 1796096700,
-        "price": 174.9
-      },
-      {
-        "unix_seconds": 1796097600,
-        "price": 186.11
-      },
-      {
-        "unix_seconds": 1796098500,
-        "price": 189.96
-      },
-      {
-        "unix_seconds": 1796099400,
-        "price": 189.09
-      },
-      {
-        "unix_seconds": 1796100300,
-        "price": 184.46
-      },
-      {
-        "unix_seconds": 1796101200,
-        "price": 193.82
-      },
-      {
-        "unix_seconds": 1796102100,
-        "price": 204.68
-      },
-      {
-        "unix_seconds": 1796103000,
-        "price": 222.24
-      },
-      {
-        "unix_seconds": 1796103900,
-        "price": 242.67
-      },
-      {
-        "unix_seconds": 1796104800,
-        "price": 244.39
-      },
-      {
-        "unix_seconds": 1796105700,
-        "price": 253.43
-      },
-      {
-        "unix_seconds": 1796106600,
-        "price": 257.46
-      },
-      {
-        "unix_seconds": 1796107500,
-        "price": 259.14
-      },
-      {
-        "unix_seconds": 1796108400,
-        "price": 273.5
-      },
-      {
-        "unix_seconds": 1796109300,
-        "price": 270.87
-      },
-      {
-        "unix_seconds": 1796110200,
-        "price": 265.0
-      },
-      {
-        "unix_seconds": 1796111100,
-        "price": 261.85
-      },
-      {
-        "unix_seconds": 1796112000,
-        "price": 254.0
-      },
-      {
-        "unix_seconds": 1796112900,
-        "price": 250.9
-      },
-      {
-        "unix_seconds": 1796113800,
-        "price": 248.97
-      },
-      {
-        "unix_seconds": 1796114700,
-        "price": 234.05
-      },
-      {
-        "unix_seconds": 1796115600,
-        "price": 242.48
-      },
-      {
-        "unix_seconds": 1796116500,
-        "price": 231.15
-      },
-      {
-        "unix_seconds": 1796117400,
-        "price": 218.01
-      },
-      {
-        "unix_seconds": 1796118300,
-        "price": 213.6
-      },
-      {
-        "unix_seconds": 1796119200,
-        "price": 216.11
-      },
-      {
-        "unix_seconds": 1796120100,
-        "price": 213.4
-      },
-      {
-        "unix_seconds": 1796121000,
-        "price": 210.79
-      },
-      {
-        "unix_seconds": 1796121900,
-        "price": 211.2
-      },
-      {
-        "unix_seconds": 1796122800,
-        "price": 211.3
-      },
-      {
-        "unix_seconds": 1796123700,
-        "price": 210.02
-      },
-      {
-        "unix_seconds": 1796124600,
-        "price": 211.3
-      },
-      {
-        "unix_seconds": 1796125500,
-        "price": 208.32
-      },
-      {
-        "unix_seconds": 1796126400,
-        "price": 213.22
-      },
-      {
-        "unix_seconds": 1796127300,
-        "price": 210.39
-      },
-      {
-        "unix_seconds": 1796128200,
-        "price": 212.48
-      },
-      {
-        "unix_seconds": 1796129100,
-        "price": 211.37
-      },
-      {
-        "unix_seconds": 1796130000,
-        "price": 217.46
-      },
-      {
-        "unix_seconds": 1796130900,
-        "price": 220.56
-      },
-      {
-        "unix_seconds": 1796131800,
-        "price": 236.48
-      },
-      {
-        "unix_seconds": 1796132700,
-        "price": 258.83
-      },
-      {
-        "unix_seconds": 1796133600,
-        "price": 257.92
-      },
-      {
-        "unix_seconds": 1796134500,
-        "price": 263.93
-      },
-      {
-        "unix_seconds": 1796135400,
-        "price": 263.97
-      },
-      {
-        "unix_seconds": 1796136300,
-        "price": 260.03
-      },
-      {
-        "unix_seconds": 1796137200,
-        "price": 256.94
-      },
-      {
-        "unix_seconds": 1796138100,
-        "price": 253.74
-      },
-      {
-        "unix_seconds": 1796139000,
-        "price": 255.1
-      },
-      {
-        "unix_seconds": 1796139900,
-        "price": 249.62
-      },
-      {
-        "unix_seconds": 1796140800,
-        "price": 262.78
-      },
-      {
-        "unix_seconds": 1796141700,
-        "price": 261.4
-      },
-      {
-        "unix_seconds": 1796142600,
-        "price": 259.04
-      },
-      {
-        "unix_seconds": 1796143500,
-        "price": 257.81
-      },
-      {
-        "unix_seconds": 1796144400,
-        "price": 258.92
-      },
-      {
-        "unix_seconds": 1796145300,
-        "price": 252.41
-      },
-      {
-        "unix_seconds": 1796146200,
-        "price": 248.79
-      },
-      {
-        "unix_seconds": 1796147100,
-        "price": 251.08
-      },
-      {
-        "unix_seconds": 1796148000,
-        "price": 255.06
-      },
-      {
-        "unix_seconds": 1796148900,
-        "price": 236.19
-      },
-      {
-        "unix_seconds": 1796149800,
-        "price": 226.88
-      },
-      {
-        "unix_seconds": 1796150700,
-        "price": 218.06
-      },
-      {
-        "unix_seconds": 1796151600,
-        "price": 224.25
-      },
-      {
-        "unix_seconds": 1796152500,
-        "price": 207.34
-      },
-      {
-        "unix_seconds": 1796153400,
-        "price": 201.2
-      },
-      {
-        "unix_seconds": 1796154300,
-        "price": 193.98
-      },
-      {
-        "unix_seconds": 1796155200,
-        "price": 196.51
-      },
-      {
-        "unix_seconds": 1796156100,
-        "price": 195.66
-      },
-      {
-        "unix_seconds": 1796157000,
-        "price": 198.49
-      },
-      {
-        "unix_seconds": 1796157900,
-        "price": 191.65
-      },
-      {
-        "unix_seconds": 1796158800,
-        "price": 203.15
-      },
-      {
-        "unix_seconds": 1796159700,
-        "price": 197.34
-      },
-      {
-        "unix_seconds": 1796160600,
-        "price": 203.39
-      },
-      {
-        "unix_seconds": 1796161500,
-        "price": 196.11
-      },
-      {
-        "unix_seconds": 1796162400,
-        "price": 203.16
-      },
-      {
-        "unix_seconds": 1796163300,
-        "price": 193.62
-      },
-      {
-        "unix_seconds": 1796164200,
-        "price": 184.82
-      },
-      {
-        "unix_seconds": 1796165100,
-        "price": 175.26
-      }
-    ],
-    "negative_periods": [],
-    "stats": {
-      "min_price": 170.28,
-      "max_price": 273.5,
-      "avg_price": 217.58,
-      "negative_hours": 0
-    }
-  },
-  "tomorrow": {
     "date": "2026-12-02",
     "resolution": "quarter_hourly",
     "prices": [
@@ -1191,6 +397,800 @@
       "min_price": 168.96,
       "max_price": 324.44,
       "avg_price": 237.84,
+      "negative_hours": 0
+    }
+  },
+  "today": {
+    "date": "2026-12-03",
+    "resolution": "quarter_hourly",
+    "prices": [
+      {
+        "unix_seconds": 1796252400,
+        "price": 246.84
+      },
+      {
+        "unix_seconds": 1796253300,
+        "price": 234.48
+      },
+      {
+        "unix_seconds": 1796254200,
+        "price": 239.99
+      },
+      {
+        "unix_seconds": 1796255100,
+        "price": 239.52
+      },
+      {
+        "unix_seconds": 1796256000,
+        "price": 238.65
+      },
+      {
+        "unix_seconds": 1796256900,
+        "price": 234.02
+      },
+      {
+        "unix_seconds": 1796257800,
+        "price": 232.99
+      },
+      {
+        "unix_seconds": 1796258700,
+        "price": 231.9
+      },
+      {
+        "unix_seconds": 1796259600,
+        "price": 234.88
+      },
+      {
+        "unix_seconds": 1796260500,
+        "price": 235.77
+      },
+      {
+        "unix_seconds": 1796261400,
+        "price": 232.23
+      },
+      {
+        "unix_seconds": 1796262300,
+        "price": 227.44
+      },
+      {
+        "unix_seconds": 1796263200,
+        "price": 224.88
+      },
+      {
+        "unix_seconds": 1796264100,
+        "price": 228.25
+      },
+      {
+        "unix_seconds": 1796265000,
+        "price": 228.04
+      },
+      {
+        "unix_seconds": 1796265900,
+        "price": 226.08
+      },
+      {
+        "unix_seconds": 1796266800,
+        "price": 234.85
+      },
+      {
+        "unix_seconds": 1796267700,
+        "price": 230.7
+      },
+      {
+        "unix_seconds": 1796268600,
+        "price": 232.13
+      },
+      {
+        "unix_seconds": 1796269500,
+        "price": 238.32
+      },
+      {
+        "unix_seconds": 1796270400,
+        "price": 232.75
+      },
+      {
+        "unix_seconds": 1796271300,
+        "price": 240.0
+      },
+      {
+        "unix_seconds": 1796272200,
+        "price": 268.19
+      },
+      {
+        "unix_seconds": 1796273100,
+        "price": 300.44
+      },
+      {
+        "unix_seconds": 1796274000,
+        "price": 233.79
+      },
+      {
+        "unix_seconds": 1796274900,
+        "price": 306.14
+      },
+      {
+        "unix_seconds": 1796275800,
+        "price": 350.03
+      },
+      {
+        "unix_seconds": 1796276700,
+        "price": 390.73
+      },
+      {
+        "unix_seconds": 1796277600,
+        "price": 440.75
+      },
+      {
+        "unix_seconds": 1796278500,
+        "price": 574.74
+      },
+      {
+        "unix_seconds": 1796279400,
+        "price": 634.5
+      },
+      {
+        "unix_seconds": 1796280300,
+        "price": 750.08
+      },
+      {
+        "unix_seconds": 1796281200,
+        "price": 725.63
+      },
+      {
+        "unix_seconds": 1796282100,
+        "price": 800.06
+      },
+      {
+        "unix_seconds": 1796283000,
+        "price": 859.53
+      },
+      {
+        "unix_seconds": 1796283900,
+        "price": 830.82
+      },
+      {
+        "unix_seconds": 1796284800,
+        "price": 838.32
+      },
+      {
+        "unix_seconds": 1796285700,
+        "price": 799.98
+      },
+      {
+        "unix_seconds": 1796286600,
+        "price": 778.6
+      },
+      {
+        "unix_seconds": 1796287500,
+        "price": 700.01
+      },
+      {
+        "unix_seconds": 1796288400,
+        "price": 661.01
+      },
+      {
+        "unix_seconds": 1796289300,
+        "price": 681.77
+      },
+      {
+        "unix_seconds": 1796290200,
+        "price": 652.48
+      },
+      {
+        "unix_seconds": 1796291100,
+        "price": 633.36
+      },
+      {
+        "unix_seconds": 1796292000,
+        "price": 629.68
+      },
+      {
+        "unix_seconds": 1796292900,
+        "price": 619.95
+      },
+      {
+        "unix_seconds": 1796293800,
+        "price": 607.99
+      },
+      {
+        "unix_seconds": 1796294700,
+        "price": 620.66
+      },
+      {
+        "unix_seconds": 1796295600,
+        "price": 606.24
+      },
+      {
+        "unix_seconds": 1796296500,
+        "price": 611.72
+      },
+      {
+        "unix_seconds": 1796297400,
+        "price": 636.29
+      },
+      {
+        "unix_seconds": 1796298300,
+        "price": 660.24
+      },
+      {
+        "unix_seconds": 1796299200,
+        "price": 750.04
+      },
+      {
+        "unix_seconds": 1796300100,
+        "price": 707.6
+      },
+      {
+        "unix_seconds": 1796301000,
+        "price": 700.97
+      },
+      {
+        "unix_seconds": 1796301900,
+        "price": 695.78
+      },
+      {
+        "unix_seconds": 1796302800,
+        "price": 732.59
+      },
+      {
+        "unix_seconds": 1796303700,
+        "price": 799.96
+      },
+      {
+        "unix_seconds": 1796304600,
+        "price": 833.2
+      },
+      {
+        "unix_seconds": 1796305500,
+        "price": 903.05
+      },
+      {
+        "unix_seconds": 1796306400,
+        "price": 839.63
+      },
+      {
+        "unix_seconds": 1796307300,
+        "price": 886.81
+      },
+      {
+        "unix_seconds": 1796308200,
+        "price": 907.21
+      },
+      {
+        "unix_seconds": 1796309100,
+        "price": 951.76
+      },
+      {
+        "unix_seconds": 1796310000,
+        "price": 860.27
+      },
+      {
+        "unix_seconds": 1796310900,
+        "price": 926.25
+      },
+      {
+        "unix_seconds": 1796311800,
+        "price": 966.75
+      },
+      {
+        "unix_seconds": 1796312700,
+        "price": 994.19
+      },
+      {
+        "unix_seconds": 1796313600,
+        "price": 870.11
+      },
+      {
+        "unix_seconds": 1796314500,
+        "price": 917.86
+      },
+      {
+        "unix_seconds": 1796315400,
+        "price": 916.23
+      },
+      {
+        "unix_seconds": 1796316300,
+        "price": 908.88
+      },
+      {
+        "unix_seconds": 1796317200,
+        "price": 952.39
+      },
+      {
+        "unix_seconds": 1796318100,
+        "price": 941.61
+      },
+      {
+        "unix_seconds": 1796319000,
+        "price": 891.37
+      },
+      {
+        "unix_seconds": 1796319900,
+        "price": 864.94
+      },
+      {
+        "unix_seconds": 1796320800,
+        "price": 851.91
+      },
+      {
+        "unix_seconds": 1796321700,
+        "price": 825.23
+      },
+      {
+        "unix_seconds": 1796322600,
+        "price": 749.4
+      },
+      {
+        "unix_seconds": 1796323500,
+        "price": 660.6
+      },
+      {
+        "unix_seconds": 1796324400,
+        "price": 650.01
+      },
+      {
+        "unix_seconds": 1796325300,
+        "price": 599.99
+      },
+      {
+        "unix_seconds": 1796326200,
+        "price": 547.98
+      },
+      {
+        "unix_seconds": 1796327100,
+        "price": 484.52
+      },
+      {
+        "unix_seconds": 1796328000,
+        "price": 518.19
+      },
+      {
+        "unix_seconds": 1796328900,
+        "price": 438.82
+      },
+      {
+        "unix_seconds": 1796329800,
+        "price": 374.94
+      },
+      {
+        "unix_seconds": 1796330700,
+        "price": 323.38
+      },
+      {
+        "unix_seconds": 1796331600,
+        "price": 364.55
+      },
+      {
+        "unix_seconds": 1796332500,
+        "price": 335.4
+      },
+      {
+        "unix_seconds": 1796333400,
+        "price": 322.97
+      },
+      {
+        "unix_seconds": 1796334300,
+        "price": 296.87
+      },
+      {
+        "unix_seconds": 1796335200,
+        "price": 313.76
+      },
+      {
+        "unix_seconds": 1796336100,
+        "price": 289.93
+      },
+      {
+        "unix_seconds": 1796337000,
+        "price": 284.92
+      },
+      {
+        "unix_seconds": 1796337900,
+        "price": 271.4
+      }
+    ],
+    "negative_periods": [],
+    "stats": {
+      "min_price": 224.88,
+      "max_price": 994.19,
+      "avg_price": 558.05,
+      "negative_hours": 0
+    }
+  },
+  "tomorrow": {
+    "date": "2026-12-04",
+    "resolution": "quarter_hourly",
+    "prices": [
+      {
+        "unix_seconds": 1796338800,
+        "price": 322.94
+      },
+      {
+        "unix_seconds": 1796339700,
+        "price": 304.0
+      },
+      {
+        "unix_seconds": 1796340600,
+        "price": 282.45
+      },
+      {
+        "unix_seconds": 1796341500,
+        "price": 274.65
+      },
+      {
+        "unix_seconds": 1796342400,
+        "price": 284.08
+      },
+      {
+        "unix_seconds": 1796343300,
+        "price": 276.18
+      },
+      {
+        "unix_seconds": 1796344200,
+        "price": 282.13
+      },
+      {
+        "unix_seconds": 1796345100,
+        "price": 284.01
+      },
+      {
+        "unix_seconds": 1796346000,
+        "price": 276.21
+      },
+      {
+        "unix_seconds": 1796346900,
+        "price": 281.08
+      },
+      {
+        "unix_seconds": 1796347800,
+        "price": 281.2
+      },
+      {
+        "unix_seconds": 1796348700,
+        "price": 272.8
+      },
+      {
+        "unix_seconds": 1796349600,
+        "price": 281.72
+      },
+      {
+        "unix_seconds": 1796350500,
+        "price": 270.01
+      },
+      {
+        "unix_seconds": 1796351400,
+        "price": 265.62
+      },
+      {
+        "unix_seconds": 1796352300,
+        "price": 261.01
+      },
+      {
+        "unix_seconds": 1796353200,
+        "price": 282.51
+      },
+      {
+        "unix_seconds": 1796354100,
+        "price": 266.51
+      },
+      {
+        "unix_seconds": 1796355000,
+        "price": 267.76
+      },
+      {
+        "unix_seconds": 1796355900,
+        "price": 275.08
+      },
+      {
+        "unix_seconds": 1796356800,
+        "price": 281.47
+      },
+      {
+        "unix_seconds": 1796357700,
+        "price": 278.16
+      },
+      {
+        "unix_seconds": 1796358600,
+        "price": 278.06
+      },
+      {
+        "unix_seconds": 1796359500,
+        "price": 320.16
+      },
+      {
+        "unix_seconds": 1796360400,
+        "price": 299.84
+      },
+      {
+        "unix_seconds": 1796361300,
+        "price": 350.08
+      },
+      {
+        "unix_seconds": 1796362200,
+        "price": 455.0
+      },
+      {
+        "unix_seconds": 1796363100,
+        "price": 499.25
+      },
+      {
+        "unix_seconds": 1796364000,
+        "price": 425.57
+      },
+      {
+        "unix_seconds": 1796364900,
+        "price": 547.77
+      },
+      {
+        "unix_seconds": 1796365800,
+        "price": 658.88
+      },
+      {
+        "unix_seconds": 1796366700,
+        "price": 695.99
+      },
+      {
+        "unix_seconds": 1796367600,
+        "price": 692.68
+      },
+      {
+        "unix_seconds": 1796368500,
+        "price": 669.96
+      },
+      {
+        "unix_seconds": 1796369400,
+        "price": 668.67
+      },
+      {
+        "unix_seconds": 1796370300,
+        "price": 641.42
+      },
+      {
+        "unix_seconds": 1796371200,
+        "price": 665.09
+      },
+      {
+        "unix_seconds": 1796372100,
+        "price": 657.28
+      },
+      {
+        "unix_seconds": 1796373000,
+        "price": 670.92
+      },
+      {
+        "unix_seconds": 1796373900,
+        "price": 722.72
+      },
+      {
+        "unix_seconds": 1796374800,
+        "price": 668.2
+      },
+      {
+        "unix_seconds": 1796375700,
+        "price": 712.87
+      },
+      {
+        "unix_seconds": 1796376600,
+        "price": 644.22
+      },
+      {
+        "unix_seconds": 1796377500,
+        "price": 662.03
+      },
+      {
+        "unix_seconds": 1796378400,
+        "price": 609.64
+      },
+      {
+        "unix_seconds": 1796379300,
+        "price": 607.01
+      },
+      {
+        "unix_seconds": 1796380200,
+        "price": 600.0
+      },
+      {
+        "unix_seconds": 1796381100,
+        "price": 583.36
+      },
+      {
+        "unix_seconds": 1796382000,
+        "price": 551.21
+      },
+      {
+        "unix_seconds": 1796382900,
+        "price": 538.56
+      },
+      {
+        "unix_seconds": 1796383800,
+        "price": 550.0
+      },
+      {
+        "unix_seconds": 1796384700,
+        "price": 582.35
+      },
+      {
+        "unix_seconds": 1796385600,
+        "price": 600.0
+      },
+      {
+        "unix_seconds": 1796386500,
+        "price": 596.64
+      },
+      {
+        "unix_seconds": 1796387400,
+        "price": 579.35
+      },
+      {
+        "unix_seconds": 1796388300,
+        "price": 583.72
+      },
+      {
+        "unix_seconds": 1796389200,
+        "price": 576.47
+      },
+      {
+        "unix_seconds": 1796390100,
+        "price": 599.99
+      },
+      {
+        "unix_seconds": 1796391000,
+        "price": 656.01
+      },
+      {
+        "unix_seconds": 1796391900,
+        "price": 679.19
+      },
+      {
+        "unix_seconds": 1796392800,
+        "price": 677.94
+      },
+      {
+        "unix_seconds": 1796393700,
+        "price": 699.99
+      },
+      {
+        "unix_seconds": 1796394600,
+        "price": 704.45
+      },
+      {
+        "unix_seconds": 1796395500,
+        "price": 726.92
+      },
+      {
+        "unix_seconds": 1796396400,
+        "price": 719.24
+      },
+      {
+        "unix_seconds": 1796397300,
+        "price": 739.41
+      },
+      {
+        "unix_seconds": 1796398200,
+        "price": 691.4
+      },
+      {
+        "unix_seconds": 1796399100,
+        "price": 741.95
+      },
+      {
+        "unix_seconds": 1796400000,
+        "price": 691.49
+      },
+      {
+        "unix_seconds": 1796400900,
+        "price": 698.12
+      },
+      {
+        "unix_seconds": 1796401800,
+        "price": 679.95
+      },
+      {
+        "unix_seconds": 1796402700,
+        "price": 688.31
+      },
+      {
+        "unix_seconds": 1796403600,
+        "price": 674.96
+      },
+      {
+        "unix_seconds": 1796404500,
+        "price": 636.63
+      },
+      {
+        "unix_seconds": 1796405400,
+        "price": 665.58
+      },
+      {
+        "unix_seconds": 1796406300,
+        "price": 663.34
+      },
+      {
+        "unix_seconds": 1796407200,
+        "price": 652.81
+      },
+      {
+        "unix_seconds": 1796408100,
+        "price": 594.07
+      },
+      {
+        "unix_seconds": 1796409000,
+        "price": 598.9
+      },
+      {
+        "unix_seconds": 1796409900,
+        "price": 519.77
+      },
+      {
+        "unix_seconds": 1796410800,
+        "price": 529.52
+      },
+      {
+        "unix_seconds": 1796411700,
+        "price": 457.21
+      },
+      {
+        "unix_seconds": 1796412600,
+        "price": 402.95
+      },
+      {
+        "unix_seconds": 1796413500,
+        "price": 363.53
+      },
+      {
+        "unix_seconds": 1796414400,
+        "price": 370.0
+      },
+      {
+        "unix_seconds": 1796415300,
+        "price": 352.81
+      },
+      {
+        "unix_seconds": 1796416200,
+        "price": 334.07
+      },
+      {
+        "unix_seconds": 1796417100,
+        "price": 304.42
+      },
+      {
+        "unix_seconds": 1796418000,
+        "price": 331.61
+      },
+      {
+        "unix_seconds": 1796418900,
+        "price": 309.03
+      },
+      {
+        "unix_seconds": 1796419800,
+        "price": 302.08
+      },
+      {
+        "unix_seconds": 1796420700,
+        "price": 280.0
+      },
+      {
+        "unix_seconds": 1796421600,
+        "price": 289.91
+      },
+      {
+        "unix_seconds": 1796422500,
+        "price": 268.34
+      },
+      {
+        "unix_seconds": 1796423400,
+        "price": 264.99
+      },
+      {
+        "unix_seconds": 1796424300,
+        "price": 257.0
+      }
+    ],
+    "negative_periods": [],
+    "stats": {
+      "min_price": 257.0,
+      "max_price": 741.95,
+      "avg_price": 490.98,
       "negative_hours": 0
     }
   }
