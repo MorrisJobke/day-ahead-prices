@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:51:25.235425+01:00",
+  "generated_at": "2026-12-05T20:27:51.759537+01:00",
   "monthly_stats": [
     {
       "year": 2020,
@@ -1914,22 +1914,22 @@
       "year": 2026,
       "month": 12,
       "label": "Dez 2026",
-      "days_analyzed": 5,
+      "days_analyzed": 6,
       "negative_days": 0,
-      "total_hours": 120.0,
-      "avg_price": 355.38,
-      "avg_daily_spread": 326.27,
+      "total_hours": 144.0,
+      "avg_price": 339.36,
+      "avg_daily_spread": 291.8,
       "max_daily_spread": 769.31,
       "buckets": {
         "deeply_negative": 0.0,
         "negative": 0.0,
         "near_zero_neg": 0.0,
         "near_zero_pos": 0.0,
-        "normal": 120.0
+        "normal": 144.0
       },
       "negative_hours": 0.0,
       "negative_pct": 0.0,
-      "daylight_hours": 41.25,
+      "daylight_hours": 49.5,
       "daylight_negative_hours": 0.0,
       "daylight_negative_pct": 0.0
     }
@@ -2052,21 +2052,21 @@
     {
       "year": 2026,
       "months_analyzed": 12,
-      "total_hours": 8136.0,
-      "avg_price": 128.47,
-      "avg_daily_spread": 190.66,
+      "total_hours": 8160.0,
+      "avg_price": 128.85,
+      "avg_daily_spread": 187.78,
       "buckets": {
         "deeply_negative": 37.0,
         "negative": 70.75,
         "near_zero_neg": 357.25,
         "near_zero_pos": 349.5,
-        "normal": 7321.5
+        "normal": 7345.5
       },
       "negative_hours": 465.0,
-      "negative_pct": 5.72,
-      "daylight_hours": 4355.25,
+      "negative_pct": 5.7,
+      "daylight_hours": 4363.5,
       "daylight_negative_hours": 457.25,
-      "daylight_negative_pct": 10.5
+      "daylight_negative_pct": 10.48
     }
   ]
 }
