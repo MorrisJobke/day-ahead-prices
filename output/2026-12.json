@@ -1,8 +1,8 @@
 {
   "year": 2026,
   "month": 12,
-  "days_analyzed": 6,
-  "total_units": 576,
+  "days_analyzed": 7,
+  "total_units": 672,
   "negative_units": 0,
   "negative_hours": 0.0,
   "daily_breakdown": [
@@ -77,6 +77,18 @@
       "min_price": 214.49,
       "max_price": 333.94,
       "avg_price": 259.2519791666667
+    },
+    {
+      "date": "2026-12-07",
+      "resolution": "quarter_hourly",
+      "total_units": 96,
+      "negative_units": 0,
+      "negative_hours": 0,
+      "negative_percentage": 0.0,
+      "periods": [],
+      "min_price": 186.51,
+      "max_price": 720.44,
+      "avg_price": 352.59614583333337
     }
   ]
 }
