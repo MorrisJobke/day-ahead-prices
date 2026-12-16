@@ -1,8 +1,8 @@
 {
   "data_period": {
     "start": "2020-01-01",
-    "end": "2026-12-15",
-    "total_days": 2541
+    "end": "2026-12-16",
+    "total_days": 2542
   },
   "total_negative_units": 3848,
   "total_negative_hours": 2303.75,
