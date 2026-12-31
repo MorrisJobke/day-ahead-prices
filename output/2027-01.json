@@ -1,0 +1,22 @@
+{
+  "year": 2027,
+  "month": 1,
+  "days_analyzed": 1,
+  "total_units": 96,
+  "negative_units": 0,
+  "negative_hours": 0.0,
+  "daily_breakdown": [
+    {
+      "date": "2027-01-01",
+      "resolution": "quarter_hourly",
+      "total_units": 96,
+      "negative_units": 0,
+      "negative_hours": 0,
+      "negative_percentage": 0.0,
+      "periods": [],
+      "min_price": 0.04,
+      "max_price": 135.37,
+      "avg_price": 44.78041666666667
+    }
+  ]
+}
