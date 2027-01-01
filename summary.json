@@ -8,24 +8,13 @@
   "total_negative_hours": 2303.75,
   "total_periods": 485,
   "current_year": {
-    "year": 2026,
-    "negative_units": 1860,
-    "negative_hours": 465.0,
+    "year": 2027,
+    "negative_units": 0,
+    "negative_hours": 0.0,
     "monthly_negative_hours": {
-      "1": 2.5,
-      "2": 5.75,
-      "3": 34.75,
-      "4": 123.0,
-      "5": 78.75,
-      "6": 49.75,
-      "7": 76.5,
-      "8": 56.5,
-      "9": 35.75,
-      "10": 1.75,
-      "11": 0.0,
-      "12": 0.0
+      "1": 0.0
     },
-    "months": 12
+    "months": 1
   },
   "eeg_rule_info": {
     "rule_start_date": "2025-02-25",
